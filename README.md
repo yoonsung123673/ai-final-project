@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # ai-final-project
 
 # 소비기록 분석 프로그램
@@ -19,3 +20,6 @@ python main.py 소비기록```
 
 #who 
 최윤성 (2026100244)
+=======
+# ai-final-project
+>>>>>>> 86c0ab55b1b60ff95ac82769bcd6df024c23ce57

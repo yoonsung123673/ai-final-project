@@ -9,7 +9,11 @@
     13주차의 첫 번째 일입니다. 고치기 전에 「명세」부터 복원하세요.
 """
 import csv
+<<<<<<< HEAD
 import sys
+=======
+
+>>>>>>> 86c0ab55b1b60ff95ac82769bcd6df024c23ce57
 import config
 
 
@@ -95,6 +99,7 @@ def 분석하고_출력하기(남김, 설정):
     else:
         print("전체 평균: 분석할 행이 없습니다")
 
+<<<<<<< HEAD
 def 결과_csv_저장(파일경로, 요약_목록):
     """요약 항목과 값을 CSV 파일로 저장한다."""
     with open(파일경로, "w", newline="", encoding="utf-8-sig") as f:
@@ -105,6 +110,11 @@ def 결과_csv_저장(파일경로, 요약_목록):
 def main():
     이름 = sys.argv[1] if len(sys.argv) > 1 else "소비기록"
     설정 = config.DOMAINS[이름]
+=======
+
+def main():
+    설정 = config.설정()
+>>>>>>> 86c0ab55b1b60ff95ac82769bcd6df024c23ce57
     print("=== %s 분석 ===" % 설정["이름"])
 
     행들 = 읽기(설정["파일"])
@@ -117,10 +127,14 @@ def main():
         " · ".join("%s %d" % (k, v) for k, v in 버림.items())))
 
     분석하고_출력하기(남김, 설정)
+<<<<<<< HEAD
     결과_csv_저장("소비기록_요약.csv", [
         ("분석_행_수", len(남김)),
         ("버린_행_수", sum(버림.values())),
     ])
+=======
+
+>>>>>>> 86c0ab55b1b60ff95ac82769bcd6df024c23ce57
 
 if __name__ == "__main__":
     main()
